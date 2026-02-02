@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background">
+
+    <!-- 标题 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="功法"
+        android:textSize="28sp"
+        android:textColor="@color/text_highlight"
+        android:textStyle="bold"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- 当前激活技能 -->
+    <TextView
+        android:id="@+id/tv_active_skill"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="当前招式: 火球术"
+        android:textSize="16sp"
+        android:textColor="@color/accent"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="12dp" />
+
+    <!-- 技能列表 -->
+    <ListView
+        android:id="@+id/lv_skills"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/card_background"
+        android:divider="@color/divider"
+        android:dividerHeight="1dp"
+        android:layout_marginHorizontal="16dp" />
+
+    <!-- 技能详情 -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/card_background"
+        app:cardCornerRadius="12dp"
+        app:contentPadding="16dp"
+        android:layout_margin="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_skill_detail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="选择功法查看详情"
+                android:textSize="14sp"
+                android:textColor="@color/text_secondary"
+                android:lineSpacingMultiplier="1.3"
+                android:layout_marginBottom="12dp" />
+
+            <!-- 操作按钮 -->
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_learn"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_columnWeight="1"
+                    android:layout_marginEnd="6dp"
+                    android:text="学习新功法"
+                    android:textSize="14sp"
+                    app:cornerRadius="24dp"
+                    android:backgroundTint="@color/button_normal" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_upgrade"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_columnWeight="1"
+                    android:layout_marginStart="6dp"
+                    android:text="升级"
+                    android:textSize="14sp"
+                    app:cornerRadius="24dp"
+                    android:backgroundTint="@color/accent"
+                    android:enabled="false" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_comprehend"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_columnWeight="1"
+                    android:layout_marginEnd="6dp"
+                    android:layout_marginTop="8dp"
+                    android:text="领悟真意"
+                    android:textSize="14sp"
+                    app:cornerRadius="24dp"
+                    android:backgroundTint="@color/element_water"
+                    android:enabled="false" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_activate"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_columnWeight="1"
+                    android:layout_marginStart="6dp"
+                    android:layout_marginTop="8dp"
+                    android:text="设为当前"
+                    android:textSize="14sp"
+                    app:cornerRadius="24dp"
+                    android:backgroundTint="@color/element_fire"
+                    android:enabled="false" />
+
+            </GridLayout>
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</LinearLayout>

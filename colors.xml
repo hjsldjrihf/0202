@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 暗黑修仙主题色 -->
+    <color name="primary">#1A1A2E</color>
+    <color name="primary_dark">#16213E</color>
+    <color name="accent">#E94560</color>
+    <color name="accent_light">#FF6B6B</color>
+    
+    <!-- 文字颜色 -->
+    <color name="text_primary">#EAEAEA</color>
+    <color name="text_secondary">#A0A0A0</color>
+    <color name="text_highlight">#FFD700</color>
+    
+    <!-- 元素颜色 -->
+    <color name="element_gold">#FFD700</color>
+    <color name="element_wood">#4CAF50</color>
+    <color name="element_water">#2196F3</color>
+    <color name="element_fire">#F44336</color>
+    <color name="element_earth">#795548</color>
+    
+    <!-- 品质颜色 -->
+    <color name="quality_white">#FFFFFF</color>
+    <color name="quality_green">#4CAF50</color>
+    <color name="quality_blue">#2196F3</color>
+    <color name="quality_purple">#9C27B0</color>
+    <color name="quality_orange">#FF9800</color>
+    <color name="quality_red">#F44336</color>
+    
+    <!-- 背景色 -->
+    <color name="background">#0F0F1A</color>
+    <color name="card_background">#1E1E2E</color>
+    <color name="divider">#2D2D3D</color>
+    
+    <!-- 按钮颜色 -->
+    <color name="button_normal">#27AE60</color>
+    <color name="button_pressed">#1E8449</color>
+    <color name="button_disabled">#555555</color>
+    
+    <!-- 进度条颜色 -->
+    <color name="hp_color">#E74C3C</color>
+    <color name="mp_color">#3498DB</color>
+    <color name="exp_color">#F1C40F</color>
+</resources>

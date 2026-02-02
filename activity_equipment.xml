@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- 标题 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="装备"
+            android:textSize="28sp"
+            android:textColor="@color/text_highlight"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 装备列表 -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/card_background"
+            app:cardCornerRadius="12dp"
+            app:contentPadding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="已装备"
+                    android:textSize="18sp"
+                    android:textColor="@color/text_highlight"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="12dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="8dp">
+
+                    <TextView
+                        android:id="@+id/tv_weapon"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="武器: 无"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_primary"
+                        android:padding="8dp"
+                        android:background="@drawable/item_background" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_unequip_weapon"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:layout_marginStart="8dp"
+                        android:text="卸下"
+                        android:textSize="12sp"
+                        app:cornerRadius="20dp"
+                        android:backgroundTint="@color/primary_dark" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="8dp">
+
+                    <TextView
+                        android:id="@+id/tv_helmet"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="头盔: 无"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_primary"
+                        android:padding="8dp"
+                        android:background="@drawable/item_background" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_unequip_helmet"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:layout_marginStart="8dp"
+                        android:text="卸下"
+                        android:textSize="12sp"
+                        app:cornerRadius="20dp"
+                        android:backgroundTint="@color/primary_dark" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="8dp">
+
+                    <TextView
+                        android:id="@+id/tv_armor"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="护甲: 无"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_primary"
+                        android:padding="8dp"
+                        android:background="@drawable/item_background" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_unequip_armor"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:layout_marginStart="8dp"
+                        android:text="卸下"
+                        android:textSize="12sp"
+                        app:cornerRadius="20dp"
+                        android:backgroundTint="@color/primary_dark" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tv_accessory"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="饰品: 无"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_primary"
+                        android:padding="8dp"
+                        android:background="@drawable/item_background" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_unequip_accessory"
+                        android:layout_width="wrap_content"
+                        android:layout_height="40dp"
+                        android:layout_marginStart="8dp"
+                        android:text="卸下"
+                        android:textSize="12sp"
+                        app:cornerRadius="20dp"
+                        android:backgroundTint="@color/primary_dark" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 共鸣信息 -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/card_background"
+            app:cardCornerRadius="12dp"
+            app:contentPadding="16dp">
+
+            <TextView
+                android:id="@+id/tv_resonance_info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="=== 共鸣效果 ===\n装备同元素装备激活共鸣"
+                android:textSize="14sp"
+                android:textColor="@color/text_secondary"
+                android:lineSpacingMultiplier="1.3" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</ScrollView>

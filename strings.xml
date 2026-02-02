@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">问道仙途</string>
+    
+    <!-- 主界面 -->
+    <string name="continue_game">继续游戏</string>
+    <string name="new_game">新建游戏</string>
+    <string name="settings">设置</string>
+    
+    <!-- 游戏界面 -->
+    <string name="start_cultivate">开始修炼</string>
+    <string name="stop_cultivate">停止修炼</string>
+    <string name="cave">洞府</string>
+    <string name="secret_realm">秘境</string>
+    <string name="equipment">装备</string>
+    <string name="skill">功法</string>
+    <string name="tribulation">渡劫</string>
+    
+    <!-- 通用 -->
+    <string name="confirm">确定</string>
+    <string name="cancel">取消</string>
+    <string name="back">返回</string>
+</resources>
